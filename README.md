@@ -5,7 +5,7 @@ Sistema básico de gestión de restaurante implementado en Python con Programaci
 
 ## Estructura del proyecto
 
-``text
+```text
 restaurante_app/
 ├── modelos/
 │   ├── __init__.py
@@ -16,6 +16,7 @@ restaurante_app/
 │   └── restaurante.py
 ├── main.py
 └── README.md
+```
 
 # Responsabilidad de cada módulo
 modelos/producto.py: define la clase Producto (código, nombre, categoría, precio, disponibilidad y método __str__), con validación para evitar precios negativos.
