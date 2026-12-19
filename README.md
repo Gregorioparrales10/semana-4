@@ -5,7 +5,7 @@ Sistema básico de gestión de restaurante implementado en Python con Programaci
 
 ## Estructura del proyecto
 
-`text
+``text
 restaurante_app/
 ├── modelos/
 │   ├── __init__.py
